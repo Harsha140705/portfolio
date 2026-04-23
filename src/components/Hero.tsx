@@ -74,9 +74,9 @@ const Hero = () => {
             {/* Inner Ring */}
             <div className="absolute inset-4 rounded-full border border-dashed border-blue-500/20 animate-[spin_60s_linear_infinite]"></div>
             
-            {/* Center Content Placeholder - you can replace src with actual image */}
+            {/* Center Content Image */}
             <div className="w-full h-full rounded-full bg-gradient-to-tr from-blue-900/50 to-slate-800 flex items-center justify-center text-slate-700 overflow-hidden relative">
-               <div className="text-6xl font-black text-slate-800">HV</div>
+               <img src="/profile.jpg" alt="Harsha Vardhan" className="w-full h-full object-cover" />
                <div className="absolute inset-0 bg-gradient-to-t from-[#020617] via-transparent to-transparent opacity-60"></div>
             </div>
 

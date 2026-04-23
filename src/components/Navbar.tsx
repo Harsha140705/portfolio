@@ -42,7 +42,7 @@ const Navbar = () => {
           ))}
         </nav>
 
-        <a href="#resume" className="hidden md:flex text-sm font-semibold border border-blue-500/30 text-blue-400 px-5 py-2.5 rounded-lg hover:bg-blue-500/10 hover:border-blue-500 transition-all shadow-[0_0_10px_rgba(59,130,246,0.1)] hover:shadow-[0_0_20px_rgba(59,130,246,0.3)]">
+        <a href="/Harshavardhan_Resume.pdf" download="Harshavardhan_Resume.pdf" className="hidden md:flex text-sm font-semibold border border-blue-500/30 text-blue-400 px-5 py-2.5 rounded-lg hover:bg-blue-500/10 hover:border-blue-500 transition-all shadow-[0_0_10px_rgba(59,130,246,0.1)] hover:shadow-[0_0_20px_rgba(59,130,246,0.3)]">
           Resume
         </a>
 
@@ -70,7 +70,7 @@ const Navbar = () => {
                 {link.name}
               </a>
             ))}
-            <a href="#resume" className="text-lg font-semibold border border-blue-500/30 text-blue-400 px-8 py-3 rounded-lg hover:bg-blue-500/10 transition-colors w-11/12 text-center mt-2">
+            <a href="/Harshavardhan_Resume.pdf" download="Harshavardhan_Resume.pdf" className="text-lg font-semibold border border-blue-500/30 text-blue-400 px-8 py-3 rounded-lg hover:bg-blue-500/10 transition-colors w-11/12 text-center mt-2">
               Resume
             </a>
           </div>
